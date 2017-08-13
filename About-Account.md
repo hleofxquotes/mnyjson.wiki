@@ -1,5 +1,5 @@
 * File: accounts.json
-* Type: Array of about account
+* Type: Array of about account objects
 * Object:
 
 	    {
