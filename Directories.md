@@ -23,9 +23,7 @@ Sample account object in this file
 	  "safeName" : "Woodgrove_Investments"
 	}
 	
-* _id: (internal) object id
-* name: the account name. User can rename the account but the *_id* will always stay the same.
-* safeName: Modified version of name that is filesystem safe. We use this name for the directory to store detail information about the account (under accounts/ directory)
+For more information see: [about acccount object] (About-Account.md)
 
 ### Directory accounts/
 ```
