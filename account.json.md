@@ -60,27 +60,27 @@
 * currentBalance: current balance
 * investmentSubType:
 
-    public static EnumInvestmentSubType toInvestmentSubType(int mnyType) {
-        switch (mnyType) {
-        case -1:
-            return NOT_APPLICABLE;
-        case 0:
-            return _403b;
-        case 1:
-            return _401k;
-        case 2:
-            return IRA;
-        case 3:
-            return KEOGH;
-        case 11:
-            return RETIREMENT;
-        default:
-            if (LOGGER.isDebugEnabled()) {
-                LOGGER.warn("Invalid mnyType=" + mnyType);
-            }
-            return UNKNOWN;
-        }
-    }
+	    public static EnumInvestmentSubType toInvestmentSubType(int mnyType) {
+	        switch (mnyType) {
+	        case -1:
+	            return NOT_APPLICABLE;
+	        case 0:
+	            return _403b;
+	        case 1:
+	            return _401k;
+	        case 2:
+	            return IRA;
+	        case 3:
+	            return KEOGH;
+	        case 11:
+	            return RETIREMENT;
+	        default:
+	            if (LOGGER.isDebugEnabled()) {
+	                LOGGER.warn("Invalid mnyType=" + mnyType);
+	            }
+	            return UNKNOWN;
+	        }
+	    }
 * relatedToAccount:
 * retirement:
 * securityHoldings:
