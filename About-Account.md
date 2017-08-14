@@ -18,4 +18,4 @@
 
 ### Notes
 
-This object is mainly use to facilitate parsing navigation. [For the actual account object, see this link](acccount.json)
+This object is mainly use to facilitate parsing navigation. For the actual account object, [see this link](account.json)
