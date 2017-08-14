@@ -9,7 +9,7 @@ Sample directory account:
 ***
 
 
-* account.json: info about the account.
+* account.json: info about the account. [More about account object](account.json)
 
 		{
 		  "_id" : 42,
