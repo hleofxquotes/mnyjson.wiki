@@ -23,7 +23,7 @@ Sample account object in this file
 	  "safeName" : "Woodgrove_Investments"
 	}
 	
-For more information see: [about acccount object] (About-Account.md)
+For more information see: [about account object](About-Account.md)
 
 ### Directory accounts/
 ```
