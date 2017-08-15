@@ -2,7 +2,8 @@
 
 This project documents the [JSON](http://www.json.org/) format for the export tool of the Sunriise project.
 
-My hope is to provide a JSON format rich enough so that data from Microsoft Money can be exported without losing various Accounts, Transactions details.
+My hope is to provide a JSON format rich enough so that data from Microsoft Money can be exported without 
+being subjected to current limitation due to QIF format.
 
 To get an [overview of the exported directory see this link](Directories)
 
