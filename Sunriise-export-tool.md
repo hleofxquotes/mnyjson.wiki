@@ -2,7 +2,16 @@
 * File: [sunriise-export-0.0.1-SNAPSHOT-exec.jar](https://github.com/hung-le/sunriise2-misc/blob/master/out/sunriise-export-0.0.1-SNAPSHOT-exec.jar?raw=true)
 
 ### Prerequisite
-* Java 1.8
+* [Java 1.8](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+* If you are not using JDK 1.8 (or above), you will see error like this
+```
+$ java -jar sunriise-export-0.0.1-SNAPSHOT-exec.jar 
+Exception in thread "main" java.lang.UnsupportedClassVersionError: com/hungle/sunriise/export/ExportToJSON : Unsupported major.minor version 52.0
+	at java.lang.ClassLoader.defineClass1(Native Method)
+	at java.lang.ClassLoader.defineClass(ClassLoader.java:803)
+	at java.security.SecureClassLoader.defineClass(SecureClassLoader.java:142)
+...
+```
 
 ### Usage
 ```
