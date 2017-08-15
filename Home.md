@@ -7,3 +7,7 @@ My hope is to provide a JSON format rich enough so that data from Microsoft Mone
 To get an [overview of the exported directory see this link](Directories)
 
 The export tool is available [at Sunriise-export-tool](Sunriise-export-tool)
+
+This work would not have been possible without the prior work by
+  * [Jackcess](http://jackcess.sourceforge.net/)
+  * [Jackcess Encrypt](http://jackcessencrypt.sourceforge.net/)
