@@ -1,4 +1,4 @@
-* [Reading accounts.json](#reading-accounts.json)
+* [Reading accounts.json](#reading-accountsjson)
 * [Transaction](#transaction)
 
 ### Reading accounts.json
