@@ -1,5 +1,5 @@
-* [Reading accounts.json](#Reading-accounts.json)
-* [Transaction](#Transaction)
+* [Reading accounts.json](#reading-accounts.json)
+* [Transaction](#transaction)
 
 ### Reading accounts.json
 
