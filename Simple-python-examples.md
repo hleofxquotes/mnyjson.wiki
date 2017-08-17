@@ -3,6 +3,8 @@
 
 ### Reading accounts.json
 
+* Sample [accounts.json](https://raw.githubusercontent.com/hleofxquotes/mnyjson/master/json/sunsetSample/accounts.json)
+
 ```
 import json
 
@@ -48,6 +50,9 @@ Number of accounts:  23
 ```
 
 ### Transaction
+
+* Sample [accounts/Woodgrove_Bank_Checking/transactions.json](https://github.com/hleofxquotes/mnyjson/blob/master/json/sunsetSample/accounts/Woodgrove_Bank_Checking/transactions.json?raw=true)
+
 ```
 # Print transaction in accounts/Woodgrove_Bank_Checking/transactions.json
 # with Payee has substring Gas
