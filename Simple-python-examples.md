@@ -3,9 +3,10 @@
 
 ### Reading accounts.json
 
-* Sample [accounts.json](https://raw.githubusercontent.com/hleofxquotes/mnyjson/master/json/sunsetSample/accounts.json)
+* Sample input file: [accounts.json](https://raw.githubusercontent.com/hleofxquotes/mnyjson/master/json/sunsetSample/accounts.json)
 
 ```
+# Save this file as transactions.py
 import json
 
 accounts = json.loads(open('accounts.json').read())
@@ -51,9 +52,10 @@ Number of accounts:  23
 
 ### Transaction
 
-* Sample [accounts/Woodgrove_Bank_Checking/transactions.json](https://github.com/hleofxquotes/mnyjson/blob/master/json/sunsetSample/accounts/Woodgrove_Bank_Checking/transactions.json?raw=true)
+* Sample input file: [accounts/Woodgrove_Bank_Checking/transactions.json](https://github.com/hleofxquotes/mnyjson/blob/master/json/sunsetSample/accounts/Woodgrove_Bank_Checking/transactions.json?raw=true)
 
 ```
+# Save this file as transactions.py
 # Print transaction in accounts/Woodgrove_Bank_Checking/transactions.json
 # with Payee has substring Gas
 
