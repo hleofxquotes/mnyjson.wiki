@@ -94,3 +94,9 @@ currencies.json
 payees.json
 securities.json
 ```
+### Parsing large file
+
+Some number for parsing a large *.mny file
+  * *.mny file size: 100M
+  * Took 4m to export
+  * Size of output JSON files: 142M
