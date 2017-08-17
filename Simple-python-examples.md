@@ -85,94 +85,7 @@ Number of transactions:  1716
    2003-07-01T07:00:00.000+0000 	The Gas Company 	-40.0
    2003-08-01T07:00:00.000+0000 	The Gas Company 	-40.0
    2003-09-01T07:00:00.000+0000 	The Gas Company 	-40.0
-   2003-10-01T07:00:00.000+0000 	The Gas Company 	-40.0
-   2003-11-01T08:00:00.000+0000 	The Gas Company 	-40.0
-   2003-12-01T08:00:00.000+0000 	The Gas Company 	-40.0
-   2004-01-01T08:00:00.000+0000 	The Gas Company 	-40.0
-   2004-02-01T08:00:00.000+0000 	The Gas Company 	-40.0
-   2004-02-29T08:00:00.000+0000 	The Gas Company 	-40.0
-   2004-03-31T08:00:00.000+0000 	The Gas Company 	-40.0
-   2004-04-30T07:00:00.000+0000 	The Gas Company 	-40.0
-   2004-05-31T07:00:00.000+0000 	The Gas Company 	-40.0
-   2004-06-30T07:00:00.000+0000 	The Gas Company 	-40.0
-   2004-07-31T07:00:00.000+0000 	The Gas Company 	-40.0
-   2004-08-31T07:00:00.000+0000 	The Gas Company 	-40.0
-   2004-09-30T07:00:00.000+0000 	The Gas Company 	-40.0
-   2004-10-31T07:00:00.000+0000 	The Gas Company 	-40.0
-   2004-11-30T08:00:00.000+0000 	The Gas Company 	-40.0
-   2004-12-31T08:00:00.000+0000 	The Gas Company 	-40.0
-   2005-01-31T08:00:00.000+0000 	The Gas Company 	-40.0
-   2005-03-01T08:00:00.000+0000 	The Gas Company 	-40.0
-   2005-04-01T08:00:00.000+0000 	The Gas Company 	-40.0
-   2005-05-01T07:00:00.000+0000 	The Gas Company 	-40.0
-   2005-06-01T07:00:00.000+0000 	The Gas Company 	-40.0
-   2005-07-01T07:00:00.000+0000 	The Gas Company 	-40.0
-   2005-08-01T07:00:00.000+0000 	The Gas Company 	-40.0
-   2005-09-01T07:00:00.000+0000 	The Gas Company 	-40.0
-   2005-10-05T07:00:00.000+0000 	The Gas Company 	-42.57
-   2005-11-01T08:00:00.000+0000 	The Gas Company 	-40.0
-   2005-12-01T08:00:00.000+0000 	The Gas Company 	-40.0
-   2006-01-01T08:00:00.000+0000 	The Gas Company 	-40.0
-   2006-02-01T08:00:00.000+0000 	The Gas Company 	-40.0
-   2006-03-01T08:00:00.000+0000 	The Gas Company 	-40.0
-   2006-04-01T08:00:00.000+0000 	The Gas Company 	-40.0
-   2006-05-01T07:00:00.000+0000 	The Gas Company 	-40.0
-   2006-06-01T07:00:00.000+0000 	The Gas Company 	-40.0
-   2006-07-01T07:00:00.000+0000 	The Gas Company 	-40.0
-   2006-08-01T07:00:00.000+0000 	The Gas Company 	-40.0
-   2006-09-01T07:00:00.000+0000 	The Gas Company 	-40.0
-   2006-10-01T07:00:00.000+0000 	The Gas Company 	-40.0
-   2006-11-01T08:00:00.000+0000 	The Gas Company 	-40.0
-   2006-12-01T08:00:00.000+0000 	The Gas Company 	-40.0
-   2007-01-01T08:00:00.000+0000 	The Gas Company 	-40.0
-   2007-02-01T08:00:00.000+0000 	The Gas Company 	-40.0
-   2007-03-01T08:00:00.000+0000 	The Gas Company 	-40.0
-   2007-04-01T07:00:00.000+0000 	The Gas Company 	-45.0
-   2007-05-01T07:00:00.000+0000 	The Gas Company 	-45.0
-   2007-06-01T07:00:00.000+0000 	The Gas Company 	-45.0
-   2007-07-01T07:00:00.000+0000 	The Gas Company 	-45.0
-   2007-08-01T07:00:00.000+0000 	The Gas Company 	-45.0
-   2007-09-01T07:00:00.000+0000 	The Gas Company 	-45.0
-   2007-10-01T07:00:00.000+0000 	The Gas Company 	-45.0
-   2007-11-01T07:00:00.000+0000 	The Gas Company 	-45.0
-   2007-12-01T08:00:00.000+0000 	The Gas Company 	-45.0
-   2008-01-01T08:00:00.000+0000 	The Gas Company 	-45.0
-   2008-02-01T08:00:00.000+0000 	The Gas Company 	-45.0
-   2008-02-29T08:00:00.000+0000 	The Gas Company 	-45.0
-   2008-03-31T07:00:00.000+0000 	The Gas Company 	-45.0
-   2008-05-01T07:00:00.000+0000 	The Gas Company 	-45.0
-   2008-06-01T07:00:00.000+0000 	The Gas Company 	-45.0
-   2008-07-01T07:00:00.000+0000 	The Gas Company 	-45.0
-   2008-08-01T07:00:00.000+0000 	The Gas Company 	-45.0
-   2008-09-01T07:00:00.000+0000 	The Gas Company 	-45.0
-   2008-10-01T07:00:00.000+0000 	The Gas Company 	-45.0
-   2008-11-01T07:00:00.000+0000 	The Gas Company 	-45.0
-   2008-12-01T08:00:00.000+0000 	The Gas Company 	-45.0
-   2009-01-01T08:00:00.000+0000 	The Gas Company 	-45.0
-   2009-02-01T08:00:00.000+0000 	The Gas Company 	-45.0
-   2009-03-01T08:00:00.000+0000 	The Gas Company 	-45.0
-   2009-04-01T07:00:00.000+0000 	The Gas Company 	-45.0
-   2009-05-01T07:00:00.000+0000 	The Gas Company 	-45.0
-   2009-06-01T07:00:00.000+0000 	The Gas Company 	-45.0
-   2009-07-01T07:00:00.000+0000 	The Gas Company 	-45.0
-   2009-08-01T07:00:00.000+0000 	The Gas Company 	-45.0
-   2009-09-01T07:00:00.000+0000 	The Gas Company 	-45.0
-   2009-10-01T07:00:00.000+0000 	The Gas Company 	-45.0
-   2009-11-01T07:00:00.000+0000 	The Gas Company 	-45.0
-   2009-12-01T08:00:00.000+0000 	The Gas Company 	-45.0
-   2010-01-01T08:00:00.000+0000 	The Gas Company 	-45.0
-   2010-02-01T08:00:00.000+0000 	The Gas Company 	-45.0
-   2010-03-01T08:00:00.000+0000 	The Gas Company 	-45.0
-   2010-04-01T07:00:00.000+0000 	The Gas Company 	-45.0
-   2010-05-01T07:00:00.000+0000 	The Gas Company 	-45.0
-   2010-06-01T07:00:00.000+0000 	The Gas Company 	-45.0
-   2010-07-01T07:00:00.000+0000 	The Gas Company 	-45.0
-   2010-08-01T07:00:00.000+0000 	The Gas Company 	-45.0
-   2010-09-01T07:00:00.000+0000 	The Gas Company 	-45.0
-   2010-10-01T07:00:00.000+0000 	The Gas Company 	-45.0
-   2010-11-01T07:00:00.000+0000 	The Gas Company 	-45.0
-   2010-12-01T08:00:00.000+0000 	The Gas Company 	-45.0
-   2011-01-01T08:00:00.000+0000 	The Gas Company 	-45.0
+...
    2011-02-01T08:00:00.000+0000 	The Gas Company 	-45.0
    2011-03-01T08:00:00.000+0000 	The Gas Company 	-45.0
    2011-04-01T07:00:00.000+0000 	The Gas Company 	-45.0
@@ -183,4 +96,63 @@ Number of transactions:  1716
    2011-09-01T07:00:00.000+0000 	The Gas Company 	-45.0
    2011-10-01T07:00:00.000+0000 	The Gas Company 	-45.0
    2011-11-01T07:00:00.000+0000 	The Gas Company 	-45.0
+```
+
+### Traverse account directory
+```
+# Example on how to read the top-level accounts.json
+# Then traverse each account directory to get 
+#  * Number of transaction
+#  * Account Type
+#  * Current balance
+
+import json
+import re
+import os
+
+accounts = json.loads(open('accounts.json').read())
+
+print '---'
+print 'Number of accounts: ', len(accounts)
+print '---'
+
+for account in accounts:
+  safeName = account['safeName']
+  fileName = os.path.join('accounts', safeName, 'account.json')
+  details = json.loads(open(fileName).read())
+  accountType = details['accountType'];
+  currentBalance = details['currentBalance'];
+  fileName = os.path.join('accounts', safeName, 'transactions.json')
+  transactions = json.loads(open(fileName).read())
+  print account['name'], '\t', accountType , '\t', len(transactions) , '\t', currentBalance
+```
+Output
+```
+$ python countTransactions.py 
+---
+Number of accounts:  23
+---
+Woodgrove Investments 	INVESTMENT 	44 	5755.42
+Woodgrove Investments (Cash) 	BANKING 	44 	-1594.62
+Woodgrove Bond Account 	INVESTMENT 	14 	4244.65
+Woodgrove Bond Account (Cash) 	BANKING 	14 	-57916.2
+Woodgrove Bank Savings 	BANKING 	176 	22946.3
+Escrow Account 	ASSET 	114 	28100.0
+Charlie's 401(k) 	INVESTMENT 	5 	38223.9
+Charlie's 401(k) (Contributions) 	BANKING 	205 	13192.68
+Home Loan 	LOAN 	240 	-149122.08
+Primary Residence 	ASSET 	0 	355000.0
+Investments to Watch 	INVESTMENT 	9 	3996.56
+Woodgrove Bank Credit Card 	CREDIT_CARD 	270 	19305.74
+Woodgrove Bank Checking 	BANKING 	1716 	22871.06
+Woodgrove Platinum Card 	CREDIT_CARD 	0 	-836.0
+Charlie & May’s Joint Investment 	INVESTMENT 	11 	19974.0
+Charlie & May’s Joint Inv (Cash) 	BANKING 	6 	-10004.15
+Previous card (No longer used) 	CREDIT_CARD 	0 	-984.25
+WoodGrove Finance Stock Options 	INVESTMENT 	12 	0.0
+WoodGrove Finance Stock Options (Cash) 	BANKING 	0 	0.0
+Commodities 	INVESTMENT 	2 	9000.0
+Commodities (Cash) 	BANKING 	3 	255.0
+ETF Brokerage Account 	INVESTMENT 	6 	3350.0
+ETF Brokerage Account (Cash) 	BANKING 	7 	2310.0
 ```
