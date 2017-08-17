@@ -12,7 +12,7 @@ being subjected to some of the limitation due to the Microsoft Money QIF export 
 
 To get an [overview of the exported directory see this link](Directories)
 
-The export tool is available [at Sunriise-export-tool](Sunriise-export-tool)
+The export tool is available [at Sunriise-export-tool](Sunriise-export-tool). A sample output is [available here](https://github.com/hleofxquotes/mnyjson/wiki/Sample-JSON-files).
 
 This work would not have been possible without the prior work by
   * [Jackcess](http://jackcess.sourceforge.net/)
