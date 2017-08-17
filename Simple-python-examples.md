@@ -1,5 +1,6 @@
 * [Reading accounts.json](#reading-accountsjson)
 * [Transaction](#transaction)
+* [Traverse account directory](#traverse-account-directory)
 
 ### Reading accounts.json
 
