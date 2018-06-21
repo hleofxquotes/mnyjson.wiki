@@ -1,5 +1,6 @@
 ### Download
-* File: [sunriise-export-0.0.1-SNAPSHOT-exec.jar](https://github.com/hung-le/sunriise2-misc/blob/master/out/sunriise-export-0.0.1-SNAPSHOT-exec.jar?raw=true)
+* File: [sunriise-export-0.0.1-SNAPSHOT-exec.zip](https://github.com/hung-le/sunriise2-misc/blob/master/out/sunriise-export-0.0.1-SNAPSHOT-exec.zip?raw=true)
+* Unzip to get file sunriise-export-0.0.1-SNAPSHOT-exec.jar
 
 ### Prerequisite
 * [Java 1.8](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
