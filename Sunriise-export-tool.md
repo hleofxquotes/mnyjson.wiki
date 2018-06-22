@@ -55,7 +55,7 @@ securities.json
 * Password: 12@ab!
 * Output: sunset-sample-pwd-6-json
 ```
-Hung-Les-MBP:local hungle$ java -jar sunriise-export-0.0.1-SNAPSHOT-exec.jar export.json ./sunset-sample-pwd-6.mny '12@ab!' ./sunset-sample-pwd-6-json
+$ java -jar sunriise-export-0.0.1-SNAPSHOT-exec.jar export.json ./sunset-sample-pwd-6.mny '12@ab!' ./sunset-sample-pwd-6-json
 0 [main] INFO  com.hungle.sunriise.export.ExportToJSONDirCmd.export(ExportToJSONDirCmd.java:52) - dbFile=./sunset-sample-pwd-6.mny
 2 [main] INFO  com.hungle.sunriise.export.ExportToJSONDirCmd.export(ExportToJSONDirCmd.java:53) - outDir=./sunset-sample-pwd-6-json
 6 [main] INFO  com.hungle.sunriise.export.AbstractExportToJSON.initThreadPool(AbstractExportToJSON.java:228) - ThreadPool is NOT enable.
@@ -87,7 +87,8 @@ Hung-Les-MBP:local hungle$ java -jar sunriise-export-0.0.1-SNAPSHOT-exec.jar exp
 2573 [main] INFO  com.hungle.sunriise.export.AbstractExportToJSON.visitAccount(AbstractExportToJSON.java:356) - > 23/23 accountName=Woodgrove Platinum Card
 2580 [main] INFO  com.hungle.sunriise.util.StopWatch.logTiming(StopWatch.java:103) - TIMING - (took 2 seconds) ms=2393, > endExport, outDir=./sunset-sample-pwd-6-json
 2580 [main] INFO  com.hungle.sunriise.io.MnyDb.close(MnyDb.java:212) - Closing dbFile=./sunset-sample-pwd-6.mny
-2581 [main] INFO  com.hungle.sunriise.export.ExportToJSONDirCmd.export(ExportToJSONDirCmd.java:69) - < DONE```
+2581 [main] INFO  com.hungle.sunriise.export.ExportToJSONDirCmd.export(ExportToJSONDirCmd.java:69) - < DONE
+```
 Export files are in directory sunset-sample-pwd-6-json
 ```
 $ ls -1 sunset-sample-pwd-6-json/
