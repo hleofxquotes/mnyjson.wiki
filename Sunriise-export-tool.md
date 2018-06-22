@@ -26,7 +26,7 @@ Usage: java com.hungle.sunriise.export.ExportToJSONCmd in.mny [password] outDir|
 * Password: N/A
 * Output: sunset01-json
 ```
-Hung-Les-MBP:local hungle$ java -jar sunriise-export-0.0.1-SNAPSHOT-exec.jar export.json sunset01.mny sunset01-json
+$ java -jar sunriise-export-0.0.1-SNAPSHOT-exec.jar export.json sunset01.mny sunset01-json
 0 [main] INFO  com.hungle.sunriise.export.ExportToJSONDirCmd.export(ExportToJSONDirCmd.java:52) - dbFile=sunset01.mny
 4 [main] INFO  com.hungle.sunriise.export.ExportToJSONDirCmd.export(ExportToJSONDirCmd.java:53) - outDir=sunset01-json
 7 [main] INFO  com.hungle.sunriise.export.AbstractExportToJSON.initThreadPool(AbstractExportToJSON.java:228) - ThreadPool is NOT enable.
