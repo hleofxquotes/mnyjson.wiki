@@ -21,7 +21,7 @@ Usage: java com.hungle.sunriise.export.ExportToJSONCmd in.mny [password] outDir|
 ```
 
 
-### Export no password
+### Export to JSON with no password
 * File: sunset01.mny
 * Password: N/A
 * Output: sunset01-json
@@ -50,7 +50,7 @@ securities.json
 
 ```
 
-### Export with password
+### Export to JSON with password
 * File: sunset-sample-pwd-6.mny
 * Password: 12@ab!
 * Output: sunset-sample-pwd-6-json
