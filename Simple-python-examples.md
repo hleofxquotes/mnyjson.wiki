@@ -3,8 +3,6 @@
 1. [Traverse account directory](#traverse-account-directory)
 1. [Securities report](#securities-report)
 
-
-
 ### Reading accounts.json
 
 Read a list of accounts, sort, iterate and print the account name and internal id.
@@ -39,3 +37,13 @@ Files:
 * Code: [securities.py](https://github.com/hleofxquotes/mnyjson/blob/master/python/securities.py)
 * Sample input file: [accounts.json](https://raw.githubusercontent.com/hleofxquotes/mnyjson/master/json/sunsetSample/accounts.json)
 * Sample output file: [securities-out.txt](https://github.com/hleofxquotes/mnyjson/blob/master/python/securities-out.txt)
+
+### Investment transactions report
+
+Print out a report of Investment transactions
+  * For each investment account, print list of transactions
+
+Files:
+* Code: [investmentTransactions.py](https://github.com/hleofxquotes/mnyjson/blob/master/python/investmentTransactions.py)
+* Sample input file: [accounts.json](https://raw.githubusercontent.com/hleofxquotes/mnyjson/master/json/sunsetSample/accounts.json)
+* Sample output file: [investmentTransactions-out.txt](https://github.com/hleofxquotes/mnyjson/blob/master/python/investmentTransactions-out.txt)
