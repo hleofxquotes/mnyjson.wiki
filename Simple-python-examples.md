@@ -2,6 +2,7 @@
 1. [Transaction](#transaction)
 1. [Traverse account directory](#traverse-account-directory)
 1. [Securities report](#securities-report)
+1. [Investment transactions](#investment-transactions-report)
 
 ### Reading accounts.json
 
@@ -24,7 +25,6 @@ Read transactions.json file from Woodgrove_Bank_Checking account, filter and pri
 Read the top-level accounts.json file; iterate through each account directory and print out the transaction count
 
 * Code: [countTransactions.py](https://github.com/hleofxquotes/mnyjson/blob/master/python/countTransactions.py)
-* Sample input file: [accounts.json](https://raw.githubusercontent.com/hleofxquotes/mnyjson/master/json/sunsetSample/accounts.json)
 * Sample output file: [countTransactions-out.txt](https://github.com/hleofxquotes/mnyjson/blob/master/python/countTransactions-out.txt)
 
 ### Securities report
@@ -35,7 +35,6 @@ Print out a report of securities
 
 Files:
 * Code: [securities.py](https://github.com/hleofxquotes/mnyjson/blob/master/python/securities.py)
-* Sample input file: [accounts.json](https://raw.githubusercontent.com/hleofxquotes/mnyjson/master/json/sunsetSample/accounts.json)
 * Sample output file: [securities-out.txt](https://github.com/hleofxquotes/mnyjson/blob/master/python/securities-out.txt)
 
 ### Investment transactions report
@@ -45,5 +44,4 @@ Print out a report of Investment transactions
 
 Files:
 * Code: [investmentTransactions.py](https://github.com/hleofxquotes/mnyjson/blob/master/python/investmentTransactions.py)
-* Sample input file: [accounts.json](https://raw.githubusercontent.com/hleofxquotes/mnyjson/master/json/sunsetSample/accounts.json)
 * Sample output file: [investmentTransactions-out.txt](https://github.com/hleofxquotes/mnyjson/blob/master/python/investmentTransactions-out.txt)
